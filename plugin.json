@@ -1,0 +1,17 @@
+{
+  "name": "Recoil",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ERcl",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/recoil-arm32.so",
+  "file64": "VST/recoil-arm64.so",
+  "description": "Recoil: drum layering. Detects every hit and adds a Transient layer on it and a Snapback layer that ends on it. 32 built-in layers, your WAVs, and your saved projects' sample pools.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

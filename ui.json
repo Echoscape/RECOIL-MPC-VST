@@ -1,0 +1,266 @@
+{
+ "kit": {
+  "theme": "violet",
+  "accent": "ff00fff0"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "TRIGGER",
+   "controls": [
+    {
+     "param": "Trigger",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Algorithm",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Threshold",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Detail",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Response",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Det Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Det High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Monitor",
+     "widget": "switch"
+    },
+    {
+     "param": "Lookahead",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "TRANSNT",
+   "controls": [
+    {
+     "param": "T On",
+     "widget": "switch"
+    },
+    {
+     "param": "T Solo",
+     "widget": "switch"
+    },
+    {
+     "param": "T Sample",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Volume",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Pitch",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "T Reverse",
+     "widget": "switch"
+    },
+    {
+     "param": "T Polarity",
+     "widget": "switch"
+    },
+    {
+     "param": "T Shift",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "T Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Decay",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Width",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "T Pan Follow",
+     "widget": "switch"
+    },
+    {
+     "param": "T Dynamics",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "SNAPBACK",
+   "controls": [
+    {
+     "param": "S On",
+     "widget": "switch"
+    },
+    {
+     "param": "S Solo",
+     "widget": "switch"
+    },
+    {
+     "param": "S Sample",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Volume",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Pitch",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S Reverse",
+     "widget": "switch"
+    },
+    {
+     "param": "S Polarity",
+     "widget": "switch"
+    },
+    {
+     "param": "S Shift",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Decay",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Width",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Pan",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S Pan Follow",
+     "widget": "switch"
+    },
+    {
+     "param": "S Dynamics",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "OUTPUT",
+   "controls": [
+    {
+     "param": "Dry",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Layers",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Limiter",
+     "widget": "switch"
+    },
+    {
+     "param": "Ceiling",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Bypass",
+     "widget": "switch"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "T Source",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S Source",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff06040a",
+  "text": "fff0f0ff",
+  "muted": "ff9a8cc8"
+ }
+}
